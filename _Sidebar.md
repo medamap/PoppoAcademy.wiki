@@ -18,8 +18,8 @@
 ## 📋 開発ドキュメント
 
 ### 要件定義
-- [Issue処理](要件/ProcessIssue)
-- [AI実行](要件/ExecuteAI)
+- [Issue処理](要件-ProcessIssue)
+- [AI実行](要件-ExecuteAI)
 
 ### その他（作成予定）
 - 設計書
