@@ -12,7 +12,8 @@
 ### Presentation Layer（最外層）
 - ユーザーインターフェイスを提供する
 - CUI/GUI/TUI などの実装
-- Application Serviceを呼び出す
+- イベント/メッセージを発行し、Application層と疎結合に連携
+- Application Serviceを直接呼び出すのではなく、メッセージングパターンを推奨（MessagePipe、EventBus等）
 
 ### Infrastructure Layer（外層）
 - 具体的な技術的実装
@@ -24,6 +25,8 @@
 - トランザクション制御
 - Domainで定義されたインターフェイスを通じてInfrastructureを呼び出す
 - ビジネスロジックは含まない（薄いレイヤー）
+- Presentationからのメッセージ/イベントを購読し、適切なドメイン操作を実行
+- 処理結果をイベントとして発行
 
 ### Domain Layer（最内層・コア）
 - ビジネスロジックの中核
